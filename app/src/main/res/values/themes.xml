@@ -27,10 +27,10 @@
         <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.AdPai.Medium</item>
     </style>
 
-    <style name="ShapeAppearance.AdPai.Large" parent="ShapeAppearance.Material3.Large">
+    <style name="ShapeAppearance.AdPai.Large" parent="ShapeAppearance.Material3.LargeComponent">
         <item name="cornerSize">24dp</item>
     </style>
-    <style name="ShapeAppearance.AdPai.Medium" parent="ShapeAppearance.Material3.Medium">
+    <style name="ShapeAppearance.AdPai.Medium" parent="ShapeAppearance.Material3.MediumComponent">
         <item name="cornerSize">16dp</item>
     </style>
 
