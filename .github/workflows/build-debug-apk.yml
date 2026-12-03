@@ -19,8 +19,14 @@ jobs:
           distribution: temurin
           java-version: "17"
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+      # Jangan pakai android-actions/setup-android: action itu mencoba
+      # menginstal paket SDK 'tools' yang sudah obsolete dan gagal.
+      # Runner ubuntu-latest sudah punya Android SDK preinstalled; tinggal
+      # pastikan platform + build-tools yang dipakai proyek ini terpasang.
+      - name: Install Android platform 35
+        run: |
+          yes | "${ANDROID_SDK_ROOT}/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null || true
+          "${ANDROID_SDK_ROOT}/cmdline-tools/latest/bin/sdkmanager" "platform-tools" "platforms;android-35" "build-tools;35.0.0"
 
       - name: Set up Gradle 8.7
         uses: gradle/actions/setup-gradle@v3
