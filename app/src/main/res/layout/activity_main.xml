@@ -39,6 +39,21 @@
                 android:layout_marginBottom="16dp" />
 
             <com.google.android.material.card.MaterialCardView
+                android:id="@+id/statsCard"
+                style="@style/Widget.AdPai.Card.Account"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp">
+                <TextView
+                    android:id="@+id/statsText"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="16dp"
+                    android:text="0 akun • 0 online • 0 belum dibaca • 0 balasan hari ini"
+                    android:textAppearance="?attr/textAppearanceTitleMedium" />
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
                 android:id="@+id/emptyCard"
                 style="@style/Widget.AdPai.Card.Account"
                 android:layout_width="match_parent"

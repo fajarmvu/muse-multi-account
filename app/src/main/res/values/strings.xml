@@ -32,4 +32,5 @@
     <string name="no_slots_left">Semua slot sudah terisi.</string>
     <string name="logged_in">Sudah login</string>
     <string name="not_logged_in">Belum login</string>
+    <string name="stats_summary">%1$d akun • %2$d online • %3$d belum dibaca • %4$d balasan hari ini</string>
 </resources>

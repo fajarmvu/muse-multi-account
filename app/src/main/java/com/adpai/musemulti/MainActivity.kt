@@ -31,6 +31,7 @@ class MainActivity : AppCompatActivity() {
     private lateinit var dashboard: DashboardStore
     private lateinit var accountList: LinearLayout
     private lateinit var emptyCard: MaterialCardView
+    private lateinit var statsText: TextView
     private lateinit var versionText: TextView
 
     private val slotColors = listOf(
@@ -45,6 +46,7 @@ class MainActivity : AppCompatActivity() {
         dashboard = DashboardStore(this)
         accountList = findViewById(R.id.accountList)
         emptyCard = findViewById(R.id.emptyCard)
+        statsText = findViewById(R.id.statsText)
         versionText = findViewById(R.id.versionText)
         setSupportActionBar(findViewById(R.id.toolbar))
         versionText.text = "v${BuildConfig.VERSION_NAME} • com.adpai.musemulti"
@@ -81,6 +83,10 @@ class MainActivity : AppCompatActivity() {
         val accounts = accountStore.load()
         accountList.removeAllViews()
         emptyCard.visibility = if (accounts.isEmpty()) View.VISIBLE else View.GONE
+        val online = accounts.count { dashboard.getStats(it.slotId).loggedIn }
+        val unread = accounts.sumOf { dashboard.getStats(it.slotId).unread }
+        val replies = accounts.sumOf { dashboard.getStats(it.slotId).repliesToday }
+        statsText.text = getString(R.string.stats_summary, accounts.size, online, unread, replies)
         val sorted = accounts.sortedWith(
             compareByDescending<AccountStore.Account> { dashboard.getStats(it.slotId).unread }
                 .thenByDescending { dashboard.getStats(it.slotId).lastOpenedAt }
