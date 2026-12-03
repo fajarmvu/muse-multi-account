@@ -11,7 +11,7 @@ dengan menyalin APK-nya.
 | Paket `com.masdien.musemulti` | **`com.adpai.musemulti`** (namespace + applicationId + semua `package` Kotlin + authority implisit) |
 | Tema AppCompat lama (`Theme.MuseMultiAccount`) | **Material Design 3 / Material You**: parent `Theme.Material3.DynamicColors.DayNight.NoActionBar`, palet tonal terracotta Muse sebagai fallback, `values-night/themes.xml` untuk mode gelap, kartu `MaterialCardView` radius 24dp, tombol pil radius 20dp, `ExtendedFloatingActionButton`, `Chip` assist, `MaterialAlertDialogBuilder`, `TextInputLayout` outline |
 | Dashboard dibangun programmatic mentah | Layout XML M3: `activity_main.xml` + `item_account.xml` (avatar lingkaran warna slot, chip Belum dibaca / Terakhir dibuka / Bisukan) |
-| Update checker ke `sansandyy162-stack/muse-multi-account` | Ke `adpai/muse-multi-account` — **ganti `REPO` di `UpdateChecker.kt` sebelum publish pertama** |
+| Update checker ke `sansandyy162-stack/muse-multi-account` | Ke `fajarmvu/muse-multi-account` — **ganti `REPO` di `UpdateChecker.kt` sebelum publish pertama** |
 | Versi | `1.0.0` (versionCode 1) — aplikasi baru, bukan lanjutan versionCode 22 aslinya |
 
 ## Yang dipertahankan (inti cara kerjanya)

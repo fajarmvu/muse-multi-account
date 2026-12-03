@@ -13,7 +13,7 @@ import java.net.URL
  */
 object UpdateChecker {
 
-    private const val REPO = "adpai/muse-multi-account"
+    private const val REPO = "fajarmvu/muse-multi-account"
     private const val API_URL = "https://api.github.com/repos/$REPO/releases/latest"
     private const val CHECK_INTERVAL_MS = 24L * 60 * 60 * 1000
 
