@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ikon launcher M3: huruf M terracotta di atas latar terang. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#D97757"
+        android:pathData="M22,78 L22,30 L38,30 L54,58 L70,30 L86,30 L86,78 L74,78 L74,44 L60,66 L48,66 L34,44 L34,78 Z" />
+</vector>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Palet tonal Material Design 3. Seed: terracotta Muse (#D97757) — dipakai sebagai
+     fallback saat Dynamic Color (Android 12+) tidak aktif. Kalau perangkat mendukung
+     Material You, tema DynamicColors di themes.xml akan menimpa palet ini dengan
+     warna wallpaper pengguna. -->
+<resources>
+    <!-- Light -->
+    <color name="md_theme_light_primary">#9C4A1F</color>
+    <color name="md_theme_light_onPrimary">#FFFFFF</color>
+    <color name="md_theme_light_primaryContainer">#FFDBCF</color>
+    <color name="md_theme_light_onPrimaryContainer">#3A1000</color>
+    <color name="md_theme_light_secondary">#77574A</color>
+    <color name="md_theme_light_onSecondary">#FFFFFF</color>
+    <color name="md_theme_light_secondaryContainer">#FFDBCF</color>
+    <color name="md_theme_light_onSecondaryContainer">#2C150D</color>
+    <color name="md_theme_light_tertiary">#6A5D00</color>
+    <color name="md_theme_light_onTertiary">#FFFFFF</color>
+    <color name="md_theme_light_tertiaryContainer">#F3E48A</color>
+    <color name="md_theme_light_onTertiaryContainer">#201C00</color>
+    <color name="md_theme_light_error">#BA1A1A</color>
+    <color name="md_theme_light_onError">#FFFFFF</color>
+    <color name="md_theme_light_errorContainer">#FFDAD6</color>
+    <color name="md_theme_light_onErrorContainer">#410002</color>
+    <color name="md_theme_light_background">#FFF8F6</color>
+    <color name="md_theme_light_onBackground">#201A18</color>
+    <color name="md_theme_light_surface">#FFF8F6</color>
+    <color name="md_theme_light_onSurface">#201A18</color>
+    <color name="md_theme_light_surfaceVariant">#F5DED6</color>
+    <color name="md_theme_light_onSurfaceVariant">#53433D</color>
+    <color name="md_theme_light_outline">#85736C</color>
+    <color name="md_theme_light_surfaceContainerLowest">#FFFFFF</color>
+    <color name="md_theme_light_surfaceContainerLow">#FFF1ED</color>
+    <color name="md_theme_light_surfaceContainer">#FCEAE5</color>
+    <color name="md_theme_light_surfaceContainerHigh">#F6E4DE</color>
+    <color name="md_theme_light_surfaceContainerHighest">#F0DCD5</color>
+
+    <!-- Dark -->
+    <color name="md_theme_dark_primary">#FFB59D</color>
+    <color name="md_theme_dark_onPrimary">#5C1D06</color>
+    <color name="md_theme_dark_primaryContainer">#7A341E</color>
+    <color name="md_theme_dark_onPrimaryContainer">#FFDBCF</color>
+    <color name="md_theme_dark_secondary">#E7BDB0</color>
+    <color name="md_theme_dark_onSecondary">#442A20</color>
+    <color name="md_theme_dark_secondaryContainer">#5D3F34</color>
+    <color name="md_theme_dark_onSecondaryContainer">#FFDBCF</color>
+    <color name="md_theme_dark_tertiary">#D7C86D</color>
+    <color name="md_theme_dark_onTertiary">#383100</color>
+    <color name="md_theme_dark_tertiaryContainer">#4E4800</color>
+    <color name="md_theme_dark_onTertiaryContainer">#F3E48A</color>
+    <color name="md_theme_dark_error">#FFB4AB</color>
+    <color name="md_theme_dark_onError">#690005</color>
+    <color name="md_theme_dark_errorContainer">#93000A</color>
+    <color name="md_theme_dark_onErrorContainer">#FFDAD6</color>
+    <color name="md_theme_dark_background">#171210</color>
+    <color name="md_theme_dark_onBackground">#EDE0DC</color>
+    <color name="md_theme_dark_surface">#171210</color>
+    <color name="md_theme_dark_onSurface">#EDE0DC</color>
+    <color name="md_theme_dark_surfaceVariant">#53433D</color>
+    <color name="md_theme_dark_onSurfaceVariant">#D8C2BA</color>
+    <color name="md_theme_dark_outline">#A08C85</color>
+    <color name="md_theme_dark_surfaceContainerLowest">#0F0C0B</color>
+    <color name="md_theme_dark_surfaceContainerLow">#201A18</color>
+    <color name="md_theme_dark_surfaceContainer">#251E1C</color>
+    <color name="md_theme_dark_surfaceContainerHigh">#2F2825</color>
+    <color name="md_theme_dark_surfaceContainerHighest">#3B3330</color>
+
+    <!-- Warna avatar akun (dipakai bergiliran, colorIndex) -->
+    <color name="slot_color_0">#9C4A1F</color>
+    <color name="slot_color_1">#2E6B4F</color>
+    <color name="slot_color_2">#3D5A9E</color>
+    <color name="slot_color_3">#7A4A9E</color>
+    <color name="slot_color_4">#9E3D6E</color>
+    <color name="slot_color_5">#8A5A00</color>
+    <color name="slot_color_6">#00696B</color>
+    <color name="slot_color_7">#5A6B00</color>
+</resources>

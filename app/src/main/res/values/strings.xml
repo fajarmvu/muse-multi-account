@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Muse Multi-Account</string>
+    <string name="app_tagline">Satu aplikasi, banyak akun Muse. Login tiap akun terpisah.</string>
+    <string name="empty_accounts">Belum ada akun. Tambah akun Muse dulu di bawah.</string>
+    <string name="add_account">Tambah akun Muse</string>
+    <string name="add_and_open">Tambah &amp; buka</string>
+    <string name="account_name_hint">Nama profil bebas, sesuai keinginan sendiri. Akun baru dapat slot proses sendiri, loginnya tidak akan menimpa akun lain.</string>
+    <string name="account_name_label">Nama akun</string>
+    <string name="account_color">Warna akun</string>
+    <string name="open">Buka</string>
+    <string name="delete_account">Hapus akun</string>
+    <string name="delete_account_confirm">Akun dihapus dari daftar dan sesi loginnya ikut kehapus. Kalau nanti ditambah lagi, harus login ulang.</string>
+    <string name="rename_account">Ganti nama</string>
+    <string name="rename_hint">Nama ini yang tampil di menu utama. Biasanya nama akun Muse yang login di sesi ini.</string>
+    <string name="cancel">Batal</string>
+    <string name="delete">Hapus</string>
+    <string name="save">Simpan</string>
+    <string name="unread">Belum dibaca</string>
+    <string name="last_opened">Terakhir dibuka</string>
+    <string name="replies_today">Balasan hari ini</string>
+    <string name="muted">Bisukan notifikasi</string>
+    <string name="reply_done">Muse selesai menjawab</string>
+    <string name="reply_done_desc">Tampil saat Muse selesai menjawab di salah satu akun</string>
+    <string name="check_update">Periksa update</string>
+    <string name="checking_update">Memeriksa update…</string>
+    <string name="update_available">Update tersedia</string>
+    <string name="up_to_date">Sudah versi terbaru</string>
+    <string name="download_from_muse">Download dari Muse</string>
+    <string name="switch_account">Ganti akun</string>
+    <string name="reload">Muat ulang</string>
+    <string name="no_slots_left">Semua slot sudah terisi.</string>
+    <string name="logged_in">Sudah login</string>
+    <string name="not_logged_in">Belum login</string>
+</resources>
